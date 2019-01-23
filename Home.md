@@ -3,3 +3,5 @@ Sezione:
 * Applicazione
 * Console_Framework
 * UI
+
+Principale riferimento, http://thrivegame.wikidot.com/
