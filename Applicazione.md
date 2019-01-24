@@ -1,4 +1,4 @@
-* Commands
+* [Commands](https://github.com/Kirilgheya/PinnacleOfHumankind/wiki/Commands)
 * DataModel
 * Engine
 * [OtherParametersStuff](https://github.com/Kirilgheya/PinnacleOfHumankind/wiki/Parametri)
