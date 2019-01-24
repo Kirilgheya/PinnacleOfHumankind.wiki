@@ -10,6 +10,7 @@ Keybind:
 				{ 'n',2 },
 				{ 'h',5 }
 			};
+
 relatedFunction = new Dictionary<int, Command>()
 			{
 				{1,new Commands.ExitCommand() },
