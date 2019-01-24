@@ -1,1 +1,1 @@
-sadasds
+Questa sezione contiene uno scheletro di framework per gestire la console di comando.
