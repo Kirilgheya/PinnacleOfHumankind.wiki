@@ -1,7 +1,7 @@
 * Commands
 * DataModel
 * Engine
-* OtherParametersStuff
+* OtherParametersStuff](https://github.com/Kirilgheya/PinnacleOfHumankind/wiki/Parametri)
 
 Bene tenere a mente queste linee guida http://thrivegame.wikidot.com/procedural-generation
 
