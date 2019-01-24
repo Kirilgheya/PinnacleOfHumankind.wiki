@@ -1,5 +1,5 @@
 * [Commands](https://github.com/Kirilgheya/PinnacleOfHumankind/wiki/Commands)
-* DataModel
+* [DataModel](https://github.com/Kirilgheya/PinnacleOfHumankind/wiki/Data-Model)
 * Engine
 * [OtherParametersStuff](https://github.com/Kirilgheya/PinnacleOfHumankind/wiki/Parametri)
 
