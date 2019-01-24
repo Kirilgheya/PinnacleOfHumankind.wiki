@@ -1,0 +1,1 @@
+Classi che modellano gli oggetti che devono far parte del resto.
