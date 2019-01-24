@@ -9,8 +9,8 @@ Keybind:
 				{ 'q',1 },
 				{ 'n',2 },
 				{ 'h',5 }
-			};`
-`relatedFunction = new Dictionary<int, Command>()
+			};
+relatedFunction = new Dictionary<int, Command>()
 			{
 				{1,new Commands.ExitCommand() },
 				{2,new Commands.NewGame() },
