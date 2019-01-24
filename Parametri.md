@@ -20,4 +20,5 @@ Keybind:
 				{5,new Commands.Help() }
 			};`
 L'idea alla base è avere due dizionari con i "caratteri" premuti a sinitra e le funzioni eseguite a destra in relazione [0-1 : 1]
-//TODO: espandere / riorganizzare i parametri e le funzionalità
+
+_**TODO: espandere / riorganizzare i parametri e le funzionalità**_
