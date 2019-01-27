@@ -3,5 +3,5 @@ Sezione:
 * [Applicazione](https://github.com/Kirilgheya/PinnacleOfHumankind/wiki/Applicazione)
 * [Console_Framework](https://github.com/Kirilgheya/PinnacleOfHumankind/wiki/Console-Framework)
 * [UI](https://github.com/Kirilgheya/PinnacleOfHumankind/wiki/UI)
-
+* [Dipendenze](https://github.com/Kirilgheya/PinnacleOfHumankind/wiki/Dipendenze)
 Principale riferimento, http://thrivegame.wikidot.com/
