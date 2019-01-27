@@ -1,0 +1,1 @@
+Inserire qui nome e versione di eventuali dipendenze usate così che si possanno importare.
