@@ -5,9 +5,11 @@
 * temperature
 
 Luminosity / Metallicity / Temperature:
-![Grafico di riferimento](https://en.wikipedia.org/wiki/Luminosity#/media/File:Hertzsprung-Russel_StarData.png)
+
+![Grafico di riferimento](https://upload.wikimedia.org/wikipedia/commons/1/17/Hertzsprung-Russel_StarData.png)
 
 Da questo grafico si nota la relazione tra luminosità, raggio e temperatura.
+
 E dalla pagina di wikiepdia per la metallicità ([questa](https://en.wikipedia.org/wiki/Metallicity)) viene detto che ` For two stars that have equal age and mass but different metallicity, the less metallic star is bluer.`
 
 Classification:
