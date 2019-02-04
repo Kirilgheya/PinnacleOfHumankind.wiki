@@ -1,0 +1,3 @@
+[Calcolo](https://www.sfu.ca/colloquium/PDC_Top/astrobiology/discovering-exoplanets/calculating-exoplanet-properties.html)
+[Archetipo](http://thrivegame.wikidot.com/procedural-planet-generator)
+[Date Provider per stelle conosciute](http://vizier.u-strasbg.fr/viz-bin/VizieR-4)
