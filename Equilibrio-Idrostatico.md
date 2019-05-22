@@ -1,0 +1,1 @@
+Ref: [This](https://en.wikipedia.org/wiki/Hydrostatic_equilibrium#Mathematical_consideration)
