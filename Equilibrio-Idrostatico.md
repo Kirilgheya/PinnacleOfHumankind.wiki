@@ -1,6 +1,6 @@
 Ref: [This](https://en.wikipedia.org/wiki/Hydrostatic_equilibrium#Mathematical_consideration)
 
-L'equazione di base più utile potrebbe essere `P_top-P_bottom=-p*g*h`
+L'equazione di base più utile potrebbe essere `P_top - P_bottom = -p * g * h`
 
 Dove:
 * P_top è la pressione sopra alla zona considerata (verso il basso)
