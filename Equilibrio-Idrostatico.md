@@ -9,4 +9,4 @@ Dove:
 * dove g è la [Gravità base](https://en.wikipedia.org/wiki/Standard_gravity)
 * dove h è l'altezza della zona da considerare
 
-Questo approssimo un cubo di altezza h. Ma ignora la differenza (gradiente) di pressione, densità e gravità.
+Questo approssima un cubo di altezza h. Ma ignora la differenza (gradiente) di pressione, densità e gravità.
