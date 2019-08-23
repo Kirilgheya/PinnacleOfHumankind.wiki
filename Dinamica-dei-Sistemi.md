@@ -1,1 +1,1 @@
-https://en.wikipedia.org/wiki/Habitability_of_binary_star_systems
+* [Sistemi stellari Binari](https://en.wikipedia.org/wiki/Habitability_of_binary_star_systems)
